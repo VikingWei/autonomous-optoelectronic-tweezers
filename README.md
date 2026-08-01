@@ -4,6 +4,10 @@ Supporting software for the accompanying *Lab on a Chip* article.
 
 **Repository:** https://github.com/VikingWei/autonomous-optoelectronic-tweezers
 
+## Authors
+
+Jing Wei, Gong Li, Zongliang Guo, Zhihao Chen, Zonghao Li, Yuanxing Geng, Kangfu Chen, Huiliang Cao, Xiaoyi Wang, Hainan Xie, Wei Xie, Yanfeng Zhang, Yujie Chen, Hang Li, Meiyi Zhou,\* Rongxin Fu,\* Huikai Xie, Steven L. Neale, and Shuailong Zhang\*
+
 ## Corresponding authors
 
 - **Meiyi Zhou** — State Key Laboratory of Chips and Systems for Advanced Light Field Display, School of Integrated Circuits and Electronics, Beijing Institute of Technology, Beijing 100081, China; Email: meiyi.zhou@bit.edu.cn
@@ -80,7 +84,7 @@ Please refer to the release tag cited in the article when reproducing results. A
 
 If you use this software, please cite:
 
-> Meiyi Zhou, Rongxin Fu, Shuailong Zhang, et al. Autonomous Optoelectronic Tweezers with Multi-Feature Visual Fusion for Ultra-Stable Optofluidic Micromanipulation. *Lab on a Chip*, under review. Software: https://github.com/VikingWei/autonomous-optoelectronic-tweezers
+> Jing Wei, Gong Li, Zongliang Guo, Zhihao Chen, Zonghao Li, Yuanxing Geng, Kangfu Chen, Huiliang Cao, Xiaoyi Wang, Hainan Xie, Wei Xie, Yanfeng Zhang, Yujie Chen, Hang Li, Meiyi Zhou, Rongxin Fu, Huikai Xie, Steven L. Neale and Shuailong Zhang. Autonomous Optoelectronic Tweezers with Multi-Feature Visual Fusion for Ultra-Stable Optofluidic Micromanipulation. *Lab on a Chip*, under review. Software: https://github.com/VikingWei/autonomous-optoelectronic-tweezers
 
 Also see `CITATION.cff`.
 

@@ -6,6 +6,34 @@ date-released: "2026-08-02"
 url: "https://github.com/VikingWei/autonomous-optoelectronic-tweezers"
 repository-code: "https://github.com/VikingWei/autonomous-optoelectronic-tweezers"
 authors:
+  - family-names: Wei
+    given-names: Jing
+  - family-names: Li
+    given-names: Gong
+  - family-names: Guo
+    given-names: Zongliang
+  - family-names: Chen
+    given-names: Zhihao
+  - family-names: Li
+    given-names: Zonghao
+  - family-names: Geng
+    given-names: Yuanxing
+  - family-names: Chen
+    given-names: Kangfu
+  - family-names: Cao
+    given-names: Huiliang
+  - family-names: Wang
+    given-names: Xiaoyi
+  - family-names: Xie
+    given-names: Hainan
+  - family-names: Xie
+    given-names: Wei
+  - family-names: Zhang
+    given-names: Yanfeng
+  - family-names: Chen
+    given-names: Yujie
+  - family-names: Li
+    given-names: Hang
   - family-names: Zhou
     given-names: Meiyi
     email: meiyi.zhou@bit.edu.cn
@@ -14,6 +42,10 @@ authors:
     given-names: Rongxin
     email: furongxin@bit.edu.cn
     affiliation: "School of Medical Technology, Beijing Institute of Technology, Beijing 100081, China"
+  - family-names: Xie
+    given-names: Huikai
+  - family-names: Neale
+    given-names: Steven L.
   - family-names: Zhang
     given-names: Shuailong
     email: shuailong.zhang@bit.edu.cn
@@ -22,10 +54,42 @@ preferred-citation:
   type: article
   title: "Autonomous Optoelectronic Tweezers with Multi-Feature Visual Fusion for Ultra-Stable Optofluidic Micromanipulation"
   authors:
+    - family-names: Wei
+      given-names: Jing
+    - family-names: Li
+      given-names: Gong
+    - family-names: Guo
+      given-names: Zongliang
+    - family-names: Chen
+      given-names: Zhihao
+    - family-names: Li
+      given-names: Zonghao
+    - family-names: Geng
+      given-names: Yuanxing
+    - family-names: Chen
+      given-names: Kangfu
+    - family-names: Cao
+      given-names: Huiliang
+    - family-names: Wang
+      given-names: Xiaoyi
+    - family-names: Xie
+      given-names: Hainan
+    - family-names: Xie
+      given-names: Wei
+    - family-names: Zhang
+      given-names: Yanfeng
+    - family-names: Chen
+      given-names: Yujie
+    - family-names: Li
+      given-names: Hang
     - family-names: Zhou
       given-names: Meiyi
     - family-names: Fu
       given-names: Rongxin
+    - family-names: Xie
+      given-names: Huikai
+    - family-names: Neale
+      given-names: Steven L.
     - family-names: Zhang
       given-names: Shuailong
   journal: "Lab on a Chip"
