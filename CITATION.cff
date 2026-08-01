@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Autonomous Optoelectronic Tweezers with Multi-Feature Visual Fusion for Ultra-Stable Optofluidic Micromanipulation"
+version: "1.0.0"
+date-released: "2026-08-02"
+url: "https://github.com/VikingWei/autonomous-optoelectronic-tweezers"
+repository-code: "https://github.com/VikingWei/autonomous-optoelectronic-tweezers"
+authors:
+  - family-names: Zhou
+    given-names: Meiyi
+    email: meiyi.zhou@bit.edu.cn
+    affiliation: "State Key Laboratory of Chips and Systems for Advanced Light Field Display, School of Integrated Circuits and Electronics, Beijing Institute of Technology, Beijing 100081, China"
+  - family-names: Fu
+    given-names: Rongxin
+    email: furongxin@bit.edu.cn
+    affiliation: "School of Medical Technology, Beijing Institute of Technology, Beijing 100081, China"
+  - family-names: Zhang
+    given-names: Shuailong
+    email: shuailong.zhang@bit.edu.cn
+    affiliation: "State Key Laboratory of Chips and Systems for Advanced Light Field Display, School of Integrated Circuits and Electronics, Beijing Institute of Technology, Beijing 100081, China"
+preferred-citation:
+  type: article
+  title: "Autonomous Optoelectronic Tweezers with Multi-Feature Visual Fusion for Ultra-Stable Optofluidic Micromanipulation"
+  authors:
+    - family-names: Zhou
+      given-names: Meiyi
+    - family-names: Fu
+      given-names: Rongxin
+    - family-names: Zhang
+      given-names: Shuailong
+  journal: "Lab on a Chip"
+  publisher: "Royal Society of Chemistry"
